@@ -2,3 +2,4 @@ Versions
 - https://www.brigade.com/elections/san-francisco
 - http://elections.virginia.gov/media/calendars-schedules/archive.html
 - http://elections.virginia.gov/casting-a-ballot/candidate-list/index.html
+- https://www.washingtonpost.com/news/powerpost/wp/2015/09/17/theres-now-a-tindr-like-app-for-matching-with-a-presidential-candidate-meet-voter-app/
