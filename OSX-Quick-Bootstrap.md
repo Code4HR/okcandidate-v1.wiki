@@ -3,11 +3,12 @@ This is a copy of the source env variables you can run if you have installed Pos
 
 Run the commented out comments once and save this as `$YOURNAME_ENV_.sh` for the project and do not commit it. 
 
+
+```
 export OKC_DB_NAME=okcandidate_dev
 export OKC_DB_USER=okcandidate
 export OKC_DB_PASSWORD=code4hr
 
-```
 # Run the below once
 # psql -d okcandidate_dev -a -f okcandidate_database_create.sql
 # psql -d okcandidate_dev -a -f okcandidate_database_sampledata.sql
