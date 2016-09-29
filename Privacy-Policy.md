@@ -14,15 +14,15 @@ OKCandidate may collect and use Users personal information for the following pur
 
 ### To run and operate our Site
 We may need your information display content on the Site correctly.
-To send periodic emails
-We may use the email address to send them information and updates pertaining to their order.
-How we protect your information
+- To send periodic emails/texts
+
+We may use the email address/telephone number to send them information and updates pertaining to their order.
+
+#### How we protect your information
 We adopt appropriate data collection, storage and processing practices and security measures to protect against unauthorized access, alteration, disclosure or destruction of your personal information, username, password, transaction information and data stored on our Site.
 
 ### Sharing your personal information
 We do not sell, trade, or rent Users personal identification information to others. We may share generic aggregated demographic information not linked to any personal identification information regarding visitors and users with our business partners, trusted affiliates and advertisers for the purposes outlined above.
-
-We may share or sell information with third parties for marketing or other purposes.
 
 ## Sharing your personal information
 This Privacy Policy governs the manner in which OKCandidate collects, uses, maintains and discloses information collected from users (each, a "User") of the http://okcandidate.code4hr.org/ website ("Site").
@@ -43,13 +43,12 @@ OKCandidate may collect and use Users personal information for the following pur
 We may need your information display content on the Site correctly.
 - To send periodic emails
 - We may use the email address to send them information and updates pertaining to their order.
+
 ## How we protect your information
 We adopt appropriate data collection, storage and processing practices and security measures to protect against unauthorized access, alteration, disclosure or destruction of your personal information, username, password, transaction information and data stored on our Site.
 
 ## Sharing your personal information
 We do not sell, trade, or rent Users personal identification information to others. We may share generic aggregated demographic information not linked to any personal identification information regarding visitors and users with our business partners, trusted affiliates and advertisers for the purposes outlined above.
-
-We may share or sell information with third parties for marketing or other purposes.
 
 ## Changes to this privacy policy
 OKCandidate has the discretion to update this privacy policy at any time. When we do, we will post a notification on the main page of our Site. We encourage Users to frequently check this page for any changes to stay informed about how we are helping to protect the personal information we collect. You acknowledge and agree that it is your responsibility to review this privacy policy periodically and become aware of modifications.
