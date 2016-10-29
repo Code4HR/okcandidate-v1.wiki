@@ -1,0 +1,1 @@
+![OKCandidate Schema](http://imgur.com/gallery/7q9dr0t)
